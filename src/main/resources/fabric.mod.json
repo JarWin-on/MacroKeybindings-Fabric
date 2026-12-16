@@ -8,7 +8,7 @@
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["dev.jarwin.ftblibraru.MacroKeybindingsFabric"]
+    "client": ["dev.jarwin.ftblibraru.FtbLibraruFabric"]
   },
   "depends": {
     "fabricloader": ">=0.18.0",
