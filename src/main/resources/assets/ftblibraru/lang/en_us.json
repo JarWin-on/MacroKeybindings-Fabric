@@ -1,0 +1,17 @@
+{
+  "key.category.ftblibraru.general": "FTB Libraru",
+  "key.ftblibraru.open_editor": "Open FTB Libraru",
+  "key.ftblibraru.macro_1": "Command 1",
+  "key.ftblibraru.macro_2": "Command 2",
+  "key.ftblibraru.macro_3": "Command 3",
+  "key.ftblibraru.macro_4": "Command 4",
+  "key.ftblibraru.macro_5": "Command 5",
+  "key.ftblibraru.macro_6": "Command 6",
+  "key.ftblibraru.macro_7": "Command 7",
+  "key.ftblibraru.macro_8": "Command 8",
+  "key.ftblibraru.macro_9": "Command 9",
+  "key.ftblibraru.macro_10": "Command 10",
+  "screen.ftblibraru.title": "Quick Command Commands",
+  "screen.ftblibraru.command": "Enter command",
+  "screen.ftblibraru.hint": "Click a key name to change its binding in Controls."
+}
