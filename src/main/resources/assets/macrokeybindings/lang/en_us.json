@@ -1,5 +1,5 @@
 {
-  "category.macrokeybindings.general": "Macro Keybindings",
+  "key.category.macrokeybindings.general": "Macro Keybindings",
   "key.macrokeybindings.open_editor": "Open Macro Editor",
   "key.macrokeybindings.previous_set": "Previous Macro Set",
   "key.macrokeybindings.next_set": "Next Macro Set",
