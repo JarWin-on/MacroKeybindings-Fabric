@@ -36,11 +36,10 @@ public final class MacroConfig {
             } else if (root.has("macro_sets") && root.get("macro_sets").isJsonArray()
                     && !root.getAsJsonArray("macro_sets").isEmpty()) {
                 JsonObject firstSet = root.getAsJsonArray("macro_sets").get(0).getAsJsonObject();
-                if (firstSet.has("commands") && firstSet.get("commands").isJsonArray()) {
-                    JsonArray commands = firstSet.getAsJsonArray("commands");
-                    for (int i = 0; i < Math.min(COMMANDS.length, commands.size()); i++) {
-                        JsonElement value = commands.get(i);
-                        if (value != null && value.isJsonPrimitive()) COMMANDS[i] = value.getAsString();
+                for (int i = 0; i < COMMANDS.length; i++) {
+                    String key = "macro" + i;
+                    if (firstSet.has(key) && !firstSet.get(key).isJsonNull()) {
+                        COMMANDS[i] = firstSet.get(key).getAsString();
                     }
                 }
                 save();
