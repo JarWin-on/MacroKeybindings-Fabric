@@ -1,0 +1,16 @@
+{
+  "category.macrokeybindings.general": "Macro Keybindings",
+  "key.macrokeybindings.open_editor": "Open Macro Editor",
+  "key.macrokeybindings.previous_set": "Previous Macro Set",
+  "key.macrokeybindings.next_set": "Next Macro Set",
+  "key.macrokeybindings.macro_0": "Macro 0",
+  "key.macrokeybindings.macro_1": "Macro 1",
+  "key.macrokeybindings.macro_2": "Macro 2",
+  "key.macrokeybindings.macro_3": "Macro 3",
+  "key.macrokeybindings.macro_4": "Macro 4",
+  "key.macrokeybindings.macro_5": "Macro 5",
+  "key.macrokeybindings.macro_6": "Macro 6",
+  "key.macrokeybindings.macro_7": "Macro 7",
+  "key.macrokeybindings.macro_8": "Macro 8",
+  "key.macrokeybindings.macro_9": "Macro 9"
+}
