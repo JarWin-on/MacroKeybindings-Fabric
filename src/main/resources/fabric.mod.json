@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "macrokeybindings",
+  "version": "${version}",
+  "name": "Macro Keybindings",
+  "description": "Configurable command macros, macro sets and timed macros for Fabric.",
+  "authors": ["JarWin-on"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.jarwin.macrokeybindings.MacroKeybindingsFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
