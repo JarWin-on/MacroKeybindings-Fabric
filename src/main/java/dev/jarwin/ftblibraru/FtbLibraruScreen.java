@@ -63,7 +63,11 @@ public final class FtbLibraruScreen extends Screen {
 
     @Override
     public void render(DrawContext context, int mouseX, int mouseY, float delta) {
-        renderBackground(context, mouseX, mouseY, delta);
+        // Avoid the vanilla background blur pass: Minecraft 1.21.11 allows
+        // only one blur operation per frame, and other UI layers may already
+        // have requested it. A translucent fill keeps this screen readable
+        // without triggering a second blur.
+        context.fill(0, 0, width, height, 0xC0101010);
         context.drawCenteredTextWithShadow(textRenderer, Text.translatable("screen.ftblibraru.title"),
                 width / 2, 12, 0xFFFFFF);
         context.drawCenteredTextWithShadow(textRenderer, Text.translatable("screen.ftblibraru.hint"),
