@@ -1,5 +1,5 @@
 {
-  "category.macrokeybindings.general": "Макросы",
+  "key.category.macrokeybindings.general": "Макросы",
   "key.macrokeybindings.open_editor": "Открыть редактор макросов",
   "key.macrokeybindings.previous_set": "Предыдущий набор макросов",
   "key.macrokeybindings.next_set": "Следующий набор макросов",
