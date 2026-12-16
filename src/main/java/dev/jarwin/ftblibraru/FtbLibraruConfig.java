@@ -45,7 +45,7 @@ public final class FtbLibraruConfig {
                 save();
             }
         } catch (Exception exception) {
-            FtbLibraruFabric.LOGGER.error("Could not read macro configuration; starting with empty commands.", exception);
+            FtbLibraruFabric.LOGGER.error("Could not read FTB Libraru configuration; starting with empty commands.", exception);
         }
     }
 
@@ -58,7 +58,7 @@ public final class FtbLibraruConfig {
             Files.createDirectories(FILE.getParent());
             Files.writeString(FILE, GSON.toJson(root));
         } catch (IOException exception) {
-            FtbLibraruFabric.LOGGER.error("Could not save macro configuration.", exception);
+            FtbLibraruFabric.LOGGER.error("Could not save FTB Libraru configuration.", exception);
         }
     }
 
