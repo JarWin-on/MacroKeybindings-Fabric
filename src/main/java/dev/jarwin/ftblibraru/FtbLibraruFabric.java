@@ -17,7 +17,7 @@ public final class FtbLibraruFabric implements ClientModInitializer {
     private static final KeyBinding.Category CATEGORY =
             KeyBinding.Category.create(Identifier.of(MOD_ID, "general"));
     private static KeyBinding openEditor;
-    private static final KeyBinding[] MACRO_KEYS = new KeyBinding[10];
+    private static final KeyBinding[] COMMAND_KEYS = new KeyBinding[10];
 
     @Override
     public void onInitializeClient() {
@@ -29,11 +29,11 @@ public final class FtbLibraruFabric implements ClientModInitializer {
                 GLFW.GLFW_KEY_KP_6, GLFW.GLFW_KEY_KP_7, GLFW.GLFW_KEY_KP_8,
                 GLFW.GLFW_KEY_KP_9
         };
-        for (int i = 0; i < MACRO_KEYS.length; i++) {
-            MACRO_KEYS[i] = register("macro_" + (i + 1), defaults[i]);
+        for (int i = 0; i < COMMAND_KEYS.length; i++) {
+            COMMAND_KEYS[i] = register("command_" + (i + 1), defaults[i]);
         }
         ClientTickEvents.END_CLIENT_TICK.register(this::onEndTick);
-        LOGGER.info("Quick Command Commands initialized for Minecraft 1.21.11.");
+        LOGGER.info("FTB Libraru initialized for Minecraft 1.21.11.");
     }
 
     private static KeyBinding register(String name, int keyCode) {
@@ -45,13 +45,13 @@ public final class FtbLibraruFabric implements ClientModInitializer {
         if (client.player == null || client.getNetworkHandler() == null) return;
         while (openEditor.wasPressed()) client.setScreen(new FtbLibraruScreen());
         if (client.currentScreen != null) return;
-        for (int i = 0; i < MACRO_KEYS.length; i++) {
-            while (MACRO_KEYS[i].wasPressed()) executeCommand(client, FtbLibraruConfig.getCommand(i));
+        for (int i = 0; i < COMMAND_KEYS.length; i++) {
+            while (COMMAND_KEYS[i].wasPressed()) executeCommand(client, FtbLibraruConfig.getCommand(i));
         }
     }
 
     static String getCommandKeyName(int index) {
-        return MACRO_KEYS[index].getBoundKeyLocalizedText().getString();
+        return COMMAND_KEYS[index].getBoundKeyLocalizedText().getString();
     }
 
     static void executeCommand(MinecraftClient client, String rawCommand) {
