@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "id": "macrokeybindings",
+  "id": "ftblibraru",
   "version": "${version}",
-  "name": "Quick Command Macros",
-  "description": "Ten configurable hotkeys that instantly send saved chat commands.",
+  "name": "FTB Libraru",
+  "description": "Independent client-side command shortcut utility with ten configurable hotkeys.",
   "authors": ["JarWin-on"],
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["dev.jarwin.macrokeybindings.MacroKeybindingsFabric"]
+    "client": ["dev.jarwin.ftblibraru.MacroKeybindingsFabric"]
   },
   "depends": {
     "fabricloader": ">=0.18.0",
