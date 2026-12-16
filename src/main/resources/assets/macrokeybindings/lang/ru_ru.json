@@ -1,0 +1,16 @@
+{
+  "category.macrokeybindings.general": "Макросы",
+  "key.macrokeybindings.open_editor": "Открыть редактор макросов",
+  "key.macrokeybindings.previous_set": "Предыдущий набор макросов",
+  "key.macrokeybindings.next_set": "Следующий набор макросов",
+  "key.macrokeybindings.macro_0": "Макрос 0",
+  "key.macrokeybindings.macro_1": "Макрос 1",
+  "key.macrokeybindings.macro_2": "Макрос 2",
+  "key.macrokeybindings.macro_3": "Макрос 3",
+  "key.macrokeybindings.macro_4": "Макрос 4",
+  "key.macrokeybindings.macro_5": "Макрос 5",
+  "key.macrokeybindings.macro_6": "Макрос 6",
+  "key.macrokeybindings.macro_7": "Макрос 7",
+  "key.macrokeybindings.macro_8": "Макрос 8",
+  "key.macrokeybindings.macro_9": "Макрос 9"
+}
