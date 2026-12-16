@@ -1,0 +1,17 @@
+{
+  "key.category.ftblibraru.general": "Быстрые команды",
+  "key.ftblibraru.open_editor": "Открыть FTB Libraru",
+  "key.ftblibraru.macro_1": "Команд 1",
+  "key.ftblibraru.macro_2": "Команд 2",
+  "key.ftblibraru.macro_3": "Команд 3",
+  "key.ftblibraru.macro_4": "Команд 4",
+  "key.ftblibraru.macro_5": "Команд 5",
+  "key.ftblibraru.macro_6": "Команд 6",
+  "key.ftblibraru.macro_7": "Команд 7",
+  "key.ftblibraru.macro_8": "Команд 8",
+  "key.ftblibraru.macro_9": "Команд 9",
+  "key.ftblibraru.macro_10": "Команд 10",
+  "screen.ftblibraru.title": "Быстрые команды команд",
+  "screen.ftblibraru.command": "Введите команду",
+  "screen.ftblibraru.hint": "Нажмите на название клавиши, чтобы изменить её в настройках управления."
+}
