@@ -2,7 +2,7 @@ package dev.jarwin.macrokeybindings;
 
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.client.gui.screen.option.OptionsScreen;
+import net.minecraft.client.gui.screen.option.ControlsOptionsScreen;
 import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.client.gui.widget.TextFieldWidget;
 import net.minecraft.text.Text;
@@ -29,7 +29,7 @@ public final class MacroScreen extends Screen {
             int y = rowStart + i * rowHeight;
             addDrawableChild(ButtonWidget.builder(
                     Text.literal((i + 1) + ". " + MacroKeybindingsFabric.getMacroKeyName(i)),
-                    button -> client.setScreen(new OptionsScreen(this, client.options))
+                    button -> client.setScreen(new ControlsOptionsScreen(this, client.options))
             ).dimensions(left, y, 68, 20).build());
 
             TextFieldWidget field = new TextFieldWidget(textRenderer, left + 74, y, fieldWidth, 20,
